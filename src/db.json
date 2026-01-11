@@ -1,0 +1,32 @@
+{
+  "eventos": [
+    {
+      "descricao": "Estudar React",
+      "inicio": "2026-01-15T09:00",
+      "fim": "2026-01-15T13:00",
+      "completo": false,
+      "id": 101
+    },
+    {
+      "descricao": "Estudar Recoil",
+      "inicio": "2026-01-16T09:00",
+      "fim": "2026-01-16T11:00",
+      "completo": false,
+      "id": 102
+    },
+    {
+      "descricao": "Estudar Typescript",
+      "inicio": "2026-01-11T09:00",
+      "fim": "2026-01-11T11:00",
+      "completo": false,
+      "id": 103
+    },
+    {
+      "descricao": "Estudar boas práticas",
+      "inicio": "2026-01-10T09:00",
+      "fim": "2026-01-10T11:00",
+      "completo": false,
+      "id": 104
+    }
+  ]
+}
